@@ -9,8 +9,8 @@ writes the same bytes.
 import os
 
 ENTRY = (
-    "Last slice, 2:14 a.m.: Rian, who swore 'no, I'm dieting', "
-    "opened my box, so his diet and I are both leftovers."
+    "Last slice, 2:14 a.m.: Rian held his goal jeans beside my open box, "
+    "got the zipper halfway, and shut my lid to earn the other half."
 )
 
 
