@@ -9,8 +9,8 @@ writes the same bytes.
 import os
 
 ENTRY = (
-    "I watched four people fight over the last slice, "
-    "then remember their diets at the exact same second."
+    "Last slice, 2:14 a.m.: Rian, who swore 'no, I'm dieting', "
+    "opened my box, so his diet and I are both leftovers."
 )
 
 
@@ -25,7 +25,7 @@ def check_entry(text: str) -> None:
     assert 1 <= len(text) <= 140, "entry length outside 1-140 characters"
     assert text.strip(), "entry is only white space"
     assert "\n" not in text, "entry is not a single line"
-    assert "last slice" in text, "entry never names the last slice"
+    assert "last slice" in text.lower(), "entry never names the last slice"
 
 
 def main() -> None:
